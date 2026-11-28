@@ -1,62 +1,93 @@
+
 [
   {
     "questionId": "plant:wall",
     "cityId": "plant",
     "buildingId": "wall",
-    "question": "🏰 MISJA: OBRONA ZIELONEGO MIASTA! Nad miasto nadciąga silny wiatr! Mieszkańcy potrzebują sztywnej osłony, która pomoże komórce zachować kształt. Która struktura pełni tę funkcję?",
-    "options": ["Mitochondrium", "Jądro komórkowe", "Ściana komórkowa", "Chloroplast"],
+    "question": "🏰 Ściana komórkowa, podobnie jak mury miasta, chroni komórkę przed uszkodzeniami i nadaje jej kształt. Z jakiej substancji jest zbudowana ściana komórkowa roślin?",
+    "options": [
+      "Z białek",
+      "Z chlorofilu",
+      "Z celulozy",
+      "Z tłuszczów"
+    ],
     "correct": 2
   },
   {
     "questionId": "bacteria:wall",
     "cityId": "bacteria",
     "buildingId": "wall",
-    "question": "🛡️ MISJA: WZMOCNIJ OBRONĘ! Bakteryjne Miasto musi zachować swój kształt i chronić wnętrze. Która struktura większości bakterii działa jak sztywne mury obronne?",
-    "options": ["Ściana komórkowa", "Jądro komórkowe", "Mitochondrium", "Chloroplast"],
+    "question": "🛡️ Jaką funkcję pełni ściana komórkowa bakterii?",
+    "options": [
+      "Chroni komórkę i nadaje jej kształt",
+      "Przechowuje informację genetyczną",
+      "Umożliwia poruszanie się",
+      "Magazynuje substancje odżywcze"
+    ],
     "correct": 0
   },
   {
     "questionId": "plant:gate",
     "cityId": "plant",
     "buildingId": "gate",
-    "question": "🚪 MISJA: NIEPROSZENI GOŚCIE! Do Zielonego Miasta próbują dostać się różne substancje. Potrzebna jest brama kontrolująca, co wnika do komórki i co ją opuszcza. Która struktura jest taką bramą?",
-    "options": ["Ściana komórkowa", "Wakuola", "Rybosomy", "Błona komórkowa"],
+    "question": "🚪 Przez bramę miasta dostarczane są potrzebne mieszkańcom towary. Która struktura komórki roślinnej kontroluje transport substancji do jej wnętrza i na zewnątrz?",
+    "options": [
+      "Ściana komórkowa",
+      "Wakuola",
+      "Jądro komórkowe",
+      "Błona komórkowa"
+    ],
     "correct": 3
   },
   {
     "questionId": "animal:gate",
     "cityId": "animal",
     "buildingId": "gate",
-    "question": "🚨 MISJA: AWARIA GRANICY! Zwierzęce Miasto nie posiada sztywnych murów obronnych. Co otacza komórkę zwierzęcą, oddziela ją od otoczenia i kontroluje przepływ substancji?",
-    "options": ["Ściana komórkowa", "Błona komórkowa", "Chloroplast", "Jądro komórkowe"],
+    "question": "🚪 Miasto zwierzęce nie ma murów obronnych, ale ma bramę. Które zdanie dotyczące budowy komórki zwierzęcej jest prawdziwe?",
+    "options": [
+      "Ma ścianę komórkową, ale nie ma błony komórkowej",
+      "Ma błonę komórkową, ale nie ma ściany komórkowej",
+      "Ma zarówno ścianę, jak i błonę komórkową",
+      "Nie ma ani ściany, ani błony komórkowej"
+    ],
     "correct": 1
   },
   {
     "questionId": "bacteria:gate",
     "cityId": "bacteria",
     "buildingId": "gate",
-    "question": "🚪 MISJA: KONTROLA DOSTAW! Bakteria potrzebuje pobierać substancje z otoczenia i usuwać niepotrzebne produkty. Która struktura kontroluje ich przepływ przez granicę komórki?",
-    "options": ["Rybosomy", "Ściana komórkowa", "Błona komórkowa", "Nić DNA"],
+    "question": "📦 Bakteria pobiera z otoczenia potrzebne jej substancje i usuwa zbędne produkty przemiany materii. Która struktura kontroluje tę wymianę?",
+    "options": [
+      "Otoczka śluzowa",
+      "Nić DNA",
+      "Błona komórkowa",
+      "Rzęska"
+    ],
     "correct": 2
   },
   {
     "questionId": "plant:power",
     "cityId": "plant",
     "buildingId": "power",
-    "question": "⚡ MISJA: BRAK ENERGII! Zielone Miasto ma zapasy substancji odżywczych, ale musi uwolnić z nich energię potrzebną do życia. Która elektrownia komórkowa odpowiada za oddychanie komórkowe?",
-    "options": ["Mitochondrium", "Chloroplast", "Wakuola", "Jądro komórkowe"],
+    "question": "🌙 Zapadła noc i chloroplasty nie mają dostępu do światła. Czy mitochondria komórek roślinnych nadal uczestniczą w uwalnianiu energii?",
+    "options": [
+      "Tak, rośliny oddychają zarówno w dzień, jak i w nocy",
+      "Nie, rośliny oddychają tylko w dzień",
+      "Nie, rośliny nie przeprowadzają oddychania komórkowego",
+      "Tak, ponieważ w nocy zachodzi fotosynteza"
+    ],
     "correct": 0
   },
   {
     "questionId": "animal:power",
     "cityId": "animal",
     "buildingId": "power",
-    "question": "🔦 MISJA: WIELKA AWARIA PRĄDU! Mitochondria w Zwierzęcym Mieście przestały prawidłowo pracować. Co może się stać, jeśli nie będą uwalniać wystarczającej ilości energii?",
+    "question": "⚡ Komórki mięśniowe potrzebują dużo energii, szczególnie podczas wysiłku fizycznego. Których organelli mają zazwyczaj szczególnie dużo?",
     "options": [
-      "Komórka zacznie przeprowadzać fotosyntezę",
-      "Komórka wytworzy ścianę komórkową",
-      "Komórka zamieni mitochondria w chloroplasty",
-      "Komórce zabraknie energii potrzebnej do wielu czynności życiowych"
+      "Wodniczek",
+      "Chloroplastów",
+      "Jąder komórkowych",
+      "Mitochondriów"
     ],
     "correct": 3
   },
@@ -64,100 +95,155 @@
     "questionId": "plant:store",
     "cityId": "plant",
     "buildingId": "store",
-    "question": "🗑️ MISJA: MAGAZYN PRZEPEŁNIONY! W Zielonym Mieście trzeba przechowywać wodę i różne substancje, także niepotrzebne produkty. Który wielki magazyn komórkowy spełnia tę funkcję?",
-    "options": ["Mitochondrium", "Duża wakuola", "Jądro komórkowe", "Chloroplast"],
+    "question": "🥀 Niepodlewana roślina zaczyna więdnąć. Która struktura jej komórek magazynuje wodę i pomaga utrzymać ich jędrność?",
+    "options": [
+      "Chloroplast",
+      "Wakuola",
+      "Jądro komórkowe",
+      "Mitochondrium"
+    ],
     "correct": 1
   },
   {
     "questionId": "animal:store",
     "cityId": "animal",
     "buildingId": "store",
-    "question": "🚛 MISJA: OPERACJA SPRZĄTANIE! W Zwierzęcym Mieście trzeba tymczasowo przechować różne substancje, również niepotrzebne. Które niewielkie struktury mogą służyć jako takie magazyny?",
-    "options": ["Chloroplasty", "Rybosomy", "Wodniczki i pęcherzyki komórkowe", "Mitochondria"],
+    "question": "📦 W komórkach zwierzęcych mogą występować małe wodniczki. Jaką funkcję mogą pełnić?",
+    "options": [
+      "Przechowują informację genetyczną",
+      "Uwalniają energię podczas oddychania",
+      "Magazynują różne substancje, w tym zbędne produkty",
+      "Kontrolują wszystkie czynności życiowe komórki"
+    ],
     "correct": 2
   },
   {
     "questionId": "plant:farm",
     "cityId": "plant",
     "buildingId": "farm",
-    "question": "☀️ MISJA: GŁODNE MIASTO! W Zielonym Mieście zabrakło pokarmu! Na szczęście świeci słońce, a mieszkańcy mają wodę i dwutlenek węgla. Która struktura wykorzysta je do produkcji substancji odżywczych podczas fotosyntezy?",
-    "options": ["Chloroplast", "Mitochondrium", "Rybosom", "Wakuola"],
+    "question": "☀️ Chloroplasty działają jak gospodarstwa produkujące pokarm. Czego potrzebuje roślina do przeprowadzenia fotosyntezy?",
+    "options": [
+      "Wody, dwutlenku węgla i światła",
+      "Glukozy, tlenu i światła",
+      "Wody, tlenu i światła",
+      "Glukozy i dwutlenku węgla"
+    ],
     "correct": 0
   },
   {
     "questionId": "plant:hall",
     "cityId": "plant",
     "buildingId": "hall",
-    "question": "🏛️ MISJA: ZAGINIONE PLANY! W ratuszu Zielonego Miasta znajdują się instrukcje potrzebne do funkcjonowania komórki. Co przechowuje jądro komórkowe?",
-    "options": ["Chlorofil", "Zapasy wody", "Tlen", "DNA zawierające informację genetyczną"],
+    "question": "🏛️ Jądro komórkowe pełni funkcję ratusza, ponieważ kieruje funkcjonowaniem komórki. Co znajduje się w jego wnętrzu?",
+    "options": [
+      "Chlorofil pochłaniający światło",
+      "Zapasy substancji odżywczych",
+      "Zbędne produkty przemiany materii",
+      "DNA zawierające informację genetyczną"
+    ],
     "correct": 3
   },
   {
     "questionId": "animal:hall",
     "cityId": "animal",
     "buildingId": "hall",
-    "question": "🏛️ MISJA: CHAOS W RATUSZU! W Zwierzęcym Mieście wszystkie zakłady czekają na instrukcje dotyczące pracy komórki. Która struktura zawiera DNA i kieruje jej funkcjonowaniem?",
-    "options": ["Mitochondrium", "Jądro komórkowe", "Wodniczka", "Błona komórkowa"],
+    "question": "🩸 Czy wiesz, że dojrzałe czerwone krwinki człowieka nie mają jądra komórkowego? Czego w związku z tym nie zawierają?",
+    "options": [
+      "Błony komórkowej",
+      "DNA",
+      "Cytozolu",
+      "Białek"
+    ],
     "correct": 1
   },
   {
     "questionId": "plant:network",
     "cityId": "plant",
     "buildingId": "network",
-    "question": "🚚 MISJA: ZATRZYMANY TRANSPORT! W Zielonym Mieście potrzebna jest sieć zakładów, które uczestniczą w produkcji i przemieszczaniu różnych substancji. Która struktura tworzy taką sieć?",
-    "options": ["Ściana komórkowa", "Chloroplast", "Siateczka śródplazmatyczna", "Jądro komórkowe"],
+    "question": "📚 Rośliny wytwarzają cukry podczas fotosyntezy. Do czego mogą je wykorzystywać?",
+    "options": [
+      "Wyłącznie jako materiał zapasowy",
+      "Wyłącznie jako źródło energii",
+      "Jako źródło energii, materiał budulcowy i zapasowy",
+      "Wyłącznie jako materiał budulcowy"
+    ],
     "correct": 2
   },
   {
     "questionId": "animal:network",
     "cityId": "animal",
     "buildingId": "network",
-    "question": "🛠️ MISJA: ZEPSUTA SIEĆ PRODUKCYJNA! Zwierzęce Miasto musi produkować białka i tłuszcze oraz transportować różne substancje wewnątrz komórki. Która struktura uczestniczy w tych zadaniach?",
-    "options": ["Siateczka śródplazmatyczna", "Ściana komórkowa", "Chloroplast", "Cytozol"],
+    "question": "🧠 Komórki jednego organizmu mogą różnić się wyglądem i pełnić różne funkcje. Które komórki człowieka odpowiadają za przekazywanie informacji i mogą mieć wypustki o długości ponad metra?",
+    "options": [
+      "Komórki nerwowe",
+      "Komórki mięśniowe",
+      "Komórki kostne",
+      "Komórki skóry"
+    ],
     "correct": 0
   },
   {
     "questionId": "plant:factory",
     "cityId": "plant",
     "buildingId": "factory",
-    "question": "🏭 MISJA: STRAJK W FABRYCE! Zielone Miasto potrzebuje nowych białek do wzrostu i prawidłowego funkcjonowania. Które małe fabryki komórkowe trzeba uruchomić?",
-    "options": ["Wakuole", "Chloroplasty", "Mitochondria", "Rybosomy"],
+    "question": "🔍 Czy wiesz, że każde włókno bawełny jest pojedynczą, wydłużoną komórką roślinną? Jaką długość może osiągać taka komórka?",
+    "options": [
+      "Kilka mikrometrów",
+      "Kilka metrów",
+      "Kilka milimetrów",
+      "Kilka centymetrów"
+    ],
     "correct": 3
   },
   {
     "questionId": "animal:factory",
     "cityId": "animal",
     "buildingId": "factory",
-    "question": "🏭 MISJA: ODBUDOWA MIASTA! Zwierzęce Miasto potrzebuje nowych białek do wzrostu i naprawy. Co produkują rybosomy?",
-    "options": ["Wodę", "Białka", "Światło słoneczne", "DNA"],
+    "question": "🥚 Większość komórek zwierzęcych można zobaczyć tylko pod mikroskopem. Które ze współczesnych zwierząt wytwarza największą pod względem objętości komórkę jajową?",
+    "options": [
+      "Płetwal błękitny",
+      "Struś afrykański",
+      "Słoń afrykański",
+      "Krokodyl nilowy"
+    ],
     "correct": 1
   },
   {
     "questionId": "bacteria:factory",
     "cityId": "bacteria",
     "buildingId": "factory",
-    "question": "🏭 MISJA: MAŁE FABRYKI, WIELKIE ZADANIE! Bakteria nie ma jądra komórkowego ani siateczki śródplazmatycznej, ale potrafi wytwarzać białka. Dzięki którym strukturom jest to możliwe?",
-    "options": ["Chloroplastom", "Mitochondriom", "Rybosomom", "Wakuolom"],
+    "question": "🏆 W 2022 roku opisano niezwykłą bakterię Thiomargarita magnifica, którą można zobaczyć gołym okiem. Jaką długość może osiągać jej komórka?",
+    "options": [
+      "2 mikrometry",
+      "2 milimetry",
+      "2 centymetry",
+      "2 metry"
+    ],
     "correct": 2
   },
   {
     "questionId": "plant:water",
     "cityId": "plant",
     "buildingId": "water",
-    "question": "🌊 MISJA: CO WYPEŁNIA MIASTO? Między strukturami Zielonego Miasta znajduje się płynne środowisko, w którym zachodzi wiele reakcji chemicznych. Jak nazywa się ta część komórki?",
-    "options": ["Cytozol", "Ściana komórkowa", "Chloroplast", "Jądro komórkowe"],
+    "question": "💧 Cytozol i cytoplazma to nie to samo. Co w komórce roślinnej nazywamy cytoplazmą?",
+    "options": [
+      "Cytozol wraz ze znajdującymi się w nim strukturami, z wyjątkiem jądra komórkowego",
+      "Wyłącznie płyn wypełniający komórkę",
+      "Wodę zgromadzoną w wakuoli",
+      "Jądro komórkowe wraz z DNA"
+    ],
     "correct": 0
   },
   {
     "questionId": "animal:water",
     "cityId": "animal",
     "buildingId": "water",
-    "question": "💦 MISJA: WNĘTRZE MIASTA! Organella Zwierzęcego Miasta są otoczone płynnym środowiskiem, w którym zachodzą liczne reakcje chemiczne. Czym jest to środowisko?",
+    "question": "🧪 W cytozolu komórki zwierzęcej zachodzi wiele reakcji chemicznych. Czym właściwie jest cytozol?",
     "options": [
-      "Twardą ścianą chroniącą komórkę",
-      "Magazynem informacji genetycznej",
-      "Organellum uwalniającym energię",
-      "Cytozolem, czyli płynną częścią cytoplazmy"
+      "Warstwą ochronną otaczającą komórkę",
+      "Pęcherzykiem magazynującym wodę",
+      "Substancją zawierającą informację genetyczną",
+      "Płynną częścią cytoplazmy"
     ],
     "correct": 3
   },
@@ -165,20 +251,25 @@
     "questionId": "bacteria:water",
     "cityId": "bacteria",
     "buildingId": "water",
-    "question": "🌊 MISJA: ŻYCIE BEZ JĄDRA! W Bakteryjnym Mieście nić DNA i rybosomy znajdują się w cytoplazmie. Jak nazywa się jej płynna część, w której zachodzi wiele reakcji chemicznych?",
-    "options": ["Chloroplast", "Cytozol", "Ściana komórkowa", "Mitochondrium"],
+    "question": "🦠 Bakterie, mimo swojej prostej budowy, przeprowadzają wiele reakcji chemicznych niezbędnych do życia. W jakiej substancji wypełniającej ich wnętrze zachodzi wiele z tych reakcji?",
+    "options": [
+      "W otoczce śluzowej",
+      "W cytozolu",
+      "W celulozie",
+      "W wakuoli"
+    ],
     "correct": 1
   },
   {
     "questionId": "bacteria:library",
     "cityId": "bacteria",
     "buildingId": "library",
-    "question": "📜 MISJA: TAJNE PLANY! Bakteria musi zachować instrukcje potrzebne do życia i rozmnażania. Nie posiada jednak jądra komórkowego! Gdzie znajduje się jej nić DNA?",
+    "question": "🧬 Bakterie nie mają jądra komórkowego, ale podobnie jak rośliny i zwierzęta posiadają materiał genetyczny. Gdzie znajduje się DNA typowej bakterii?",
     "options": [
       "W mitochondrium",
-      "W chloroplaście",
-      "W cytozolu, ponieważ bakteria nie ma jądra komórkowego",
-      "W ścianie komórkowej"
+      "W ścianie komórkowej",
+      "W cytoplazmie, nieoddzielone od niej otoczką jądrową",
+      "W otoczce śluzowej"
     ],
     "correct": 2
   }
