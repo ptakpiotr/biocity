@@ -121,7 +121,7 @@ export const CityMap = memo(({ places, solved, selected, onSelect }: CityMapProp
     >
       <div className="map-toolbar">
         <div>
-          <strong>{t(`cities.${city}.title`)}</strong>
+          <strong>{t(`cities.${city}.name`)}</strong>
         </div>
         <div>
           <span className="map-progress">{t("map.progress", { count, total: places.length })}</span>

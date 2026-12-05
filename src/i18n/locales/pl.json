@@ -64,14 +64,17 @@
   "cities": {
     "plant": {
       "title": "Komórka roślinna",
+      "name": "Chloropolis",
       "description": "Zobacz, jak działa komórka rośliny."
     },
     "animal": {
       "title": "Komórka zwierzęca",
+      "name": "Zoopolis",
       "description": "Zobacz, jak działa komórka zwierzęcia."
     },
     "bacteria": {
       "title": "Komórka bakteryjna",
+      "name": "Bakteriopolis",
       "description": "Zobacz, jak działa komórka bakterii."
     }
   },

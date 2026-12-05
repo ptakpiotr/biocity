@@ -44,7 +44,7 @@ export const QuestionDialog = ({
       }}
     >
       <div className="dialog-toolbar">
-        <span>{t(`cities.${place.cityId}.title`)}</span>
+        <span>{t(`cities.${place.cityId}.name`)}</span>
         <button type="button" autoFocus onClick={onClose} aria-label={t("question.close")}>
           ×
         </button>
