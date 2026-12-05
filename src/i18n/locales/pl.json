@@ -52,6 +52,8 @@
     "placeholder": "Ta zagadka nie jest jeszcze gotowa. Odkryj pozostałe budynki.",
     "incorrect": "To nie ta odpowiedź. Spróbuj ponownie.",
     "correct": "Dobrze! {{organelle}}. {{explanation}}",
+    "correctReview": "Dobrze!",
+    "correctWithExplanation": "Dobrze! {{explanation}}",
     "answerLabel": "Odpowiedź {{letter}}",
     "answerLabelWithText": "Odpowiedź {{letter}}: {{text}}"
   },

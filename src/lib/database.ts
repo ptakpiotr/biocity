@@ -19,6 +19,22 @@ db.version(2)
     await transaction.table("cityPlaces").bulkPut(createCityQuestions(legacy));
   });
 
+db.version(3)
+  .stores({
+    places: "id",
+    cityPlaces: "questionId, cityId, id, &[cityId+id]",
+  })
+  .upgrade(async (transaction) => {
+    for (const seed of initialQuestions) {
+      if (seed.id !== "network" && seed.id !== "factory") continue;
+      await transaction.table("cityPlaces").update(seed.questionId, {
+        name: seed.name,
+        organelle: seed.organelle,
+        text: seed.text,
+      });
+    }
+  });
+
 export const readPlaces = async (): Promise<Place[]> => {
   const rows = await db.cityPlaces.toArray();
   const byId = new Map(rows.map((row) => [row.questionId, row]));

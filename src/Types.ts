@@ -41,8 +41,10 @@ export interface PlacesProps {
   places: Place[];
 }
 
+export type QuizQuestion = Pick<Place, "questionId" | "question" | "options" | "correct">;
+
 export interface QuestionProps {
-  place: Place;
+  place: QuizQuestion & Partial<Pick<Place, "id" | "name" | "organelle" | "text">>;
   done: boolean;
   onDone: () => void;
 }

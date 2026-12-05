@@ -1,0 +1,87 @@
+[
+  {
+    "question": "Które struktury występują zarówno w typowej komórce roślinnej, zwierzęcej, jak i bakteryjnej?",
+    "options": [
+      "Jądro komórkowe, błona komórkowa i cytozol",
+      "Błona komórkowa, cytozol i DNA",
+      "Ściana komórkowa, cytozol i DNA",
+      "Mitochondria, błona komórkowa i DNA"
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Pod mikroskopem obserwujesz komórkę zawierającą jądro, chloroplasty i ścianę komórkową. Jaka to komórka?",
+    "options": [
+      "Komórka zwierzęca",
+      "Komórka bakteryjna",
+      "Komórka roślinna",
+      "Każda z wymienionych"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Dlaczego bakterie zaliczamy do organizmów bezjądrowych?",
+    "options": [
+      "Ponieważ ich DNA nie znajduje się w jądrze komórkowym",
+      "Ponieważ nie posiadają materiału genetycznego",
+      "Ponieważ nie posiadają błony komórkowej",
+      "Ponieważ są organizmami jednokomórkowymi"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Niektóre bakterie potrafią samodzielnie poruszać się w wodzie. Która struktura im to umożliwia?",
+    "options": ["Otoczka śluzowa", "Nić DNA", "Ściana komórkowa", "Rzęska"],
+    "correct": 3
+  },
+  {
+    "question": "☀️ Jaki barwnik umożliwia pochłanianie energii światła potrzebnej do fotosyntezy?",
+    "options": ["Hemoglobina", "Chlorofil", "Melanina", "Karoten"],
+    "correct": 1
+  },
+  {
+    "question": "Jakie substancje powstają podczas fotosyntezy?",
+    "options": [
+      "Woda i dwutlenek węgla",
+      "Glukoza i dwutlenek węgla",
+      "Glukoza i tlen",
+      "Woda i tlen"
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Czym różnią się organizmy samożywne od cudzożywnych?",
+    "options": [
+      "Organizmy samożywne samodzielnie wytwarzają substancje odżywcze, a cudzożywne pobierają je z otoczenia",
+      "Organizmy cudzożywne nie potrzebują energii",
+      "Organizmy samożywne nie przeprowadzają oddychania komórkowego",
+      "Organizmy samożywne są zawsze jednokomórkowe"
+    ],
+    "correct": 0
+  },
+  {
+    "question": "⚡ Jakie substancje są wykorzystywane podczas oddychania tlenowego?",
+    "options": [
+      "Woda i dwutlenek węgla",
+      "Glukoza i woda",
+      "Tlen i dwutlenek węgla",
+      "Glukoza i tlen"
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Podczas przygotowywania ciasta drożdżowego jego objętość zwiększa się. Jaki gaz wytwarzany przez drożdże jest za to odpowiedzialny?",
+    "options": ["Tlen", "Dwutlenek węgla", "Azot", "Wodór"],
+    "correct": 1
+  },
+  {
+    "question": "Do produkcji jogurtu wykorzystuje się bakterie. Jaki proces umożliwia jego powstanie?",
+    "options": [
+      "Fotosynteza",
+      "Fermentacja alkoholowa",
+      "Fermentacja mlekowa",
+      "Oddychanie tlenowe"
+    ],
+    "correct": 2
+  }
+]

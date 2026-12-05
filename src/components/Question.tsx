@@ -23,9 +23,9 @@ export const Question = memo(({ place, done, onDone }: QuestionProps) => {
   return (
     <section className="question-card">
       <div className="big-icon">
-        <AppIcon name={place.id} />
+        <AppIcon name={place.id ?? "review"} />
       </div>
-      <h2>{place.name}</h2>
+      {place.name && <h2>{place.name}</h2>}
       <h3>{place.question}</h3>
       {!configured && <p>{t("question.placeholder")}</p>}
       <div className="answers">
@@ -49,7 +49,11 @@ export const Question = memo(({ place, done, onDone }: QuestionProps) => {
       <div aria-live="polite">
         {done ? (
           <p className="feedback">
-            {t("question.correct", { organelle: place.organelle, explanation: place.text })}
+            {place.organelle && place.text
+              ? t("question.correct", { organelle: place.organelle, explanation: place.text })
+              : place.text
+                ? t("question.correctWithExplanation", { explanation: place.text })
+                : t("question.correctReview")}
           </p>
         ) : (
           choice !== null && <p className="feedback">{t("question.incorrect")}</p>

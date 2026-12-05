@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { useTranslation } from "react-i18next";
-import type { QuestionProps } from "@/Types";
+import type { Place, QuestionProps } from "@/Types";
 import { Question } from "@/components/Question";
 
 export const QuestionDialog = ({
@@ -8,7 +8,7 @@ export const QuestionDialog = ({
   done,
   onDone,
   onClose,
-}: QuestionProps & { onClose: () => void }) => {
+}: QuestionProps & { place: Place; onClose: () => void }) => {
   const ref = useRef<HTMLDialogElement>(null);
   const { t } = useTranslation();
   useEffect(() => {

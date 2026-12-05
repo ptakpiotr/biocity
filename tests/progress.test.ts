@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vite-plus/test";
 import { initialCityPlaces } from "@/data/questions";
+import { reviewQuestions } from "@/data/reviewQuestions";
+import { isQuestionReady } from "@/lib/questions";
 import { getCompletedCities, getReviewProgress } from "@/lib/progress";
 import { completeCity, getQuestion } from "./fixtures";
 
@@ -35,6 +37,32 @@ describe("ukończenie komórek i odblokowanie powtórki", () => {
 
 describe("przebieg powtórki", () => {
   const places = [getQuestion("plant"), getQuestion("animal"), getQuestion("bacteria")];
+
+  it("nowa powtórka zawiera 10 gotowych pytań i ignoruje zaliczenia dawnych pytań z budynków", () => {
+    expect(reviewQuestions).toHaveLength(10);
+    expect(reviewQuestions.every(isQuestionReady)).toBe(true);
+    expect(new Set(reviewQuestions.map((question) => question.questionId)).size).toBe(10);
+    expect(
+      getReviewProgress(
+        reviewQuestions,
+        initialCityPlaces.map((place) => place.questionId),
+      ),
+    ).toEqual({ count: 0, total: 10, pending: reviewQuestions[0] });
+  });
+
+  it("nowa powtórka przechodzi do następnego pytania, a po dziesiątym jest ukończona", () => {
+    expect(getReviewProgress(reviewQuestions, [reviewQuestions[0].questionId])).toEqual({
+      count: 1,
+      total: 10,
+      pending: reviewQuestions[1],
+    });
+    expect(
+      getReviewProgress(
+        reviewQuestions,
+        reviewQuestions.map((question) => question.questionId),
+      ),
+    ).toEqual({ count: 10, total: 10, pending: undefined });
+  });
 
   it("zaliczenie struktury roślinnej nie zalicza tej samej struktury zwierzęcej lub bakteryjnej", () => {
     const result = getReviewProgress(places, ["plant:gate"]);

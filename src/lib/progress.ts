@@ -9,7 +9,10 @@ export const getCompletedCities = (places: Place[], solved: Progress["solved"]) 
   });
 };
 
-export const getReviewProgress = (places: Place[], review: string[]) => ({
+export const getReviewProgress = <T extends { questionId: string }>(
+  places: T[],
+  review: string[],
+) => ({
   pending: places.find((place) => !review.includes(place.questionId)),
   count: places.filter((place) => review.includes(place.questionId)).length,
   total: places.length,

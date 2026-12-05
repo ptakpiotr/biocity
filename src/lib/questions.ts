@@ -1,6 +1,6 @@
-import type { Place } from "@/Types";
+import type { QuizQuestion } from "@/Types";
 
-export const isQuestionReady = (place: Place): boolean => {
+export const isQuestionReady = (place: QuizQuestion): boolean => {
   const question = place.question.trim();
   const answers = place.options.map((answer) => answer.trim().toLocaleLowerCase("pl"));
 
@@ -16,5 +16,5 @@ export const isQuestionReady = (place: Place): boolean => {
   );
 };
 
-export const getQuestionKey = (place: Place): string =>
+export const getQuestionKey = (place: QuizQuestion): string =>
   JSON.stringify([place.questionId, place.question, place.options, place.correct]);

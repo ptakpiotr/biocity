@@ -1,16 +1,10 @@
-
 [
   {
     "questionId": "plant:wall",
     "cityId": "plant",
     "buildingId": "wall",
     "question": "🏰 Ściana komórkowa, podobnie jak mury miasta, chroni komórkę przed uszkodzeniami i nadaje jej kształt. Z jakiej substancji jest zbudowana ściana komórkowa roślin?",
-    "options": [
-      "Z białek",
-      "Z chlorofilu",
-      "Z celulozy",
-      "Z tłuszczów"
-    ],
+    "options": ["Z białek", "Z chlorofilu", "Z celulozy", "Z tłuszczów"],
     "correct": 2
   },
   {
@@ -31,12 +25,7 @@
     "cityId": "plant",
     "buildingId": "gate",
     "question": "🚪 Przez bramę miasta dostarczane są potrzebne mieszkańcom towary. Która struktura komórki roślinnej kontroluje transport substancji do jej wnętrza i na zewnątrz?",
-    "options": [
-      "Ściana komórkowa",
-      "Wakuola",
-      "Jądro komórkowe",
-      "Błona komórkowa"
-    ],
+    "options": ["Ściana komórkowa", "Wakuola", "Jądro komórkowe", "Błona komórkowa"],
     "correct": 3
   },
   {
@@ -57,12 +46,7 @@
     "cityId": "bacteria",
     "buildingId": "gate",
     "question": "📦 Bakteria pobiera z otoczenia potrzebne jej substancje i usuwa zbędne produkty przemiany materii. Która struktura kontroluje tę wymianę?",
-    "options": [
-      "Otoczka śluzowa",
-      "Nić DNA",
-      "Błona komórkowa",
-      "Rzęska"
-    ],
+    "options": ["Otoczka śluzowa", "Nić DNA", "Błona komórkowa", "Rzęska"],
     "correct": 2
   },
   {
@@ -83,12 +67,7 @@
     "cityId": "animal",
     "buildingId": "power",
     "question": "⚡ Komórki mięśniowe potrzebują dużo energii, szczególnie podczas wysiłku fizycznego. Których organelli mają zazwyczaj szczególnie dużo?",
-    "options": [
-      "Wodniczek",
-      "Chloroplastów",
-      "Jąder komórkowych",
-      "Mitochondriów"
-    ],
+    "options": ["Wodniczek", "Chloroplastów", "Jąder komórkowych", "Mitochondriów"],
     "correct": 3
   },
   {
@@ -96,12 +75,7 @@
     "cityId": "plant",
     "buildingId": "store",
     "question": "🥀 Niepodlewana roślina zaczyna więdnąć. Która struktura jej komórek magazynuje wodę i pomaga utrzymać ich jędrność?",
-    "options": [
-      "Chloroplast",
-      "Wakuola",
-      "Jądro komórkowe",
-      "Mitochondrium"
-    ],
+    "options": ["Chloroplast", "Wakuola", "Jądro komórkowe", "Mitochondrium"],
     "correct": 1
   },
   {
@@ -148,12 +122,7 @@
     "cityId": "animal",
     "buildingId": "hall",
     "question": "🩸 Czy wiesz, że dojrzałe czerwone krwinki człowieka nie mają jądra komórkowego? Czego w związku z tym nie zawierają?",
-    "options": [
-      "Błony komórkowej",
-      "DNA",
-      "Cytozolu",
-      "Białek"
-    ],
+    "options": ["Błony komórkowej", "DNA", "Cytozolu", "Białek"],
     "correct": 1
   },
   {
@@ -174,12 +143,7 @@
     "cityId": "animal",
     "buildingId": "network",
     "question": "🧠 Komórki jednego organizmu mogą różnić się wyglądem i pełnić różne funkcje. Które komórki człowieka odpowiadają za przekazywanie informacji i mogą mieć wypustki o długości ponad metra?",
-    "options": [
-      "Komórki nerwowe",
-      "Komórki mięśniowe",
-      "Komórki kostne",
-      "Komórki skóry"
-    ],
+    "options": ["Komórki nerwowe", "Komórki mięśniowe", "Komórki kostne", "Komórki skóry"],
     "correct": 0
   },
   {
@@ -187,12 +151,7 @@
     "cityId": "plant",
     "buildingId": "factory",
     "question": "🔍 Czy wiesz, że każde włókno bawełny jest pojedynczą, wydłużoną komórką roślinną? Jaką długość może osiągać taka komórka?",
-    "options": [
-      "Kilka mikrometrów",
-      "Kilka metrów",
-      "Kilka milimetrów",
-      "Kilka centymetrów"
-    ],
+    "options": ["Kilka mikrometrów", "Kilka metrów", "Kilka milimetrów", "Kilka centymetrów"],
     "correct": 3
   },
   {
@@ -200,12 +159,7 @@
     "cityId": "animal",
     "buildingId": "factory",
     "question": "🥚 Większość komórek zwierzęcych można zobaczyć tylko pod mikroskopem. Które ze współczesnych zwierząt wytwarza największą pod względem objętości komórkę jajową?",
-    "options": [
-      "Płetwal błękitny",
-      "Struś afrykański",
-      "Słoń afrykański",
-      "Krokodyl nilowy"
-    ],
+    "options": ["Płetwal błękitny", "Struś afrykański", "Słoń afrykański", "Krokodyl nilowy"],
     "correct": 1
   },
   {
@@ -213,12 +167,7 @@
     "cityId": "bacteria",
     "buildingId": "factory",
     "question": "🏆 W 2022 roku opisano niezwykłą bakterię Thiomargarita magnifica, którą można zobaczyć gołym okiem. Jaką długość może osiągać jej komórka?",
-    "options": [
-      "2 mikrometry",
-      "2 milimetry",
-      "2 centymetry",
-      "2 metry"
-    ],
+    "options": ["2 mikrometry", "2 milimetry", "2 centymetry", "2 metry"],
     "correct": 2
   },
   {
@@ -252,12 +201,7 @@
     "cityId": "bacteria",
     "buildingId": "water",
     "question": "🦠 Bakterie, mimo swojej prostej budowy, przeprowadzają wiele reakcji chemicznych niezbędnych do życia. W jakiej substancji wypełniającej ich wnętrze zachodzi wiele z tych reakcji?",
-    "options": [
-      "W otoczce śluzowej",
-      "W cytozolu",
-      "W celulozie",
-      "W wakuoli"
-    ],
+    "options": ["W otoczce śluzowej", "W cytozolu", "W celulozie", "W wakuoli"],
     "correct": 1
   },
   {
