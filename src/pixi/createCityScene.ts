@@ -53,7 +53,7 @@ export const createCityScene = (options: CitySceneOptions): CityScene => {
               .fill({ color: selected === place.id ? theme.accent : 0xa4e0b9, alpha: 0.17 })
               .stroke({ color: selected === place.id ? theme.accent : 0xa4e0b9, width: 2 });
           }
-          const art = drawDistinctLandmark(building, place.id, u, v, city);
+          const art = drawDistinctLandmark(building, place.id, u, v, city, place.name);
           building.eventMode = "static";
           building.cursor = "pointer";
           building.on("pointertap", () => options.onSelect(place.id));

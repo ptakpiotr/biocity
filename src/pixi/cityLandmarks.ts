@@ -28,17 +28,6 @@ const sign = (
   label.position.set(x, y);
   parent.addChild(label);
 };
-const cog = (p: CityPen, x: number, y: number, radius: number, color: number) => {
-  for (let i = 0; i < 12; i++) {
-    const a = (i * Math.PI) / 6;
-    p.g.circle(x + Math.cos(a) * radius, y + Math.sin(a) * radius, 4).fill(color);
-  }
-  p.g
-    .circle(x, y, radius)
-    .fill(color)
-    .circle(x, y, radius * 0.42)
-    .fill(0x334e52);
-};
 const flag = (p: CityPen, u: number, v: number, z: number, color: number) => {
   const [x, y] = project(u, v, z);
   p.g
@@ -74,7 +63,69 @@ export const drawDistinctLandmark = (
   u: number,
   v: number,
   city: CityId,
+  name: string,
 ): CityPen => {
+  if (id === "network" || id === "factory") {
+    const p = new CityPen(parent);
+    const palette = {
+      plant: { roof: 0xb56146, front: 0xf0d3a5, side: 0xc1ae82, sign: 0x496e4b },
+      animal: { roof: 0xaff7ed, front: 0x496e8c, side: 0x29485f, sign: 0x2c4664 },
+      bacteria: { roof: 0x41968c, front: 0xd29760, side: 0xab7248, sign: 0x8c5e38 },
+    }[city];
+    p.box(u - 10, v - 10, 150, 115, 6, palette.roof, palette.front, palette.side);
+    if (id === "network") {
+      // School: classrooms, a pitched roof, a clock and an open book.
+      p.box(u, v, 130, 90, 62, palette.front, palette.front, palette.side);
+      p.windows(u, v, 130, 90, 62, 2);
+      p.roof(u, v, 130, 90, 62, palette.roof);
+      p.box(u + 51, v + 91, 28, 2, 32, palette.sign, palette.sign, palette.side);
+      const [x, y] = project(u + 65, v + 45, 99);
+      p.g.circle(x, y, 13).fill(0xffefd0).stroke({ color: palette.sign, width: 2 });
+      p.g
+        .moveTo(x, y - 8)
+        .lineTo(x, y)
+        .lineTo(x + 6, y + 3)
+        .stroke({ color: palette.sign, width: 2 });
+      const [bx, by] = project(u + 65, v + 94, 49);
+      p.face(
+        [
+          [bx - 16, by - 7],
+          [bx, by - 3],
+          [bx, by + 10],
+          [bx - 16, by + 6],
+        ],
+        0xffefd0,
+      );
+      p.face(
+        [
+          [bx, by - 3],
+          [bx + 16, by - 7],
+          [bx + 16, by + 6],
+          [bx, by + 10],
+        ],
+        0xe4bf81,
+      );
+      sign(parent, u + 65, v + 94, 72, name.toLocaleUpperCase("pl"), palette.sign);
+    } else {
+      // Natural history museum: a columned entrance and a leaf emblem.
+      p.box(u, v, 130, 75, 65, palette.front, palette.front, palette.side);
+      p.box(u + 48, v + 76, 34, 1, 42, palette.sign, palette.sign, palette.side);
+      for (const du of [12, 35, 95, 118]) {
+        p.box(u + du, v + 78, 8, 15, 54, 0xffefd0, 0xffefd0, palette.side);
+        p.box(u + du - 3, v + 76, 14, 19, 5, palette.roof, palette.front, palette.side, 54);
+      }
+      p.box(u - 4, v + 73, 138, 25, 8, palette.roof, palette.front, palette.side, 59);
+      p.roof(u - 4, v - 4, 138, 101, 67, palette.roof);
+      const [x, y] = project(u + 65, v + 40, 108);
+      p.g.ellipse(x, y, 11, 18).fill(0x70a562);
+      p.g
+        .moveTo(x, y + 12)
+        .lineTo(x, y - 12)
+        .stroke({ color: 0xffefd0, width: 2 });
+      sign(parent, u + 65, v + 98, 79, name.toLocaleUpperCase("pl"), palette.sign);
+    }
+    return p;
+  }
   if (city === "plant") {
     const p = drawLandmark(parent, id, u, v, city);
     switch (id) {
@@ -167,29 +218,6 @@ export const drawDistinctLandmark = (
         sign(parent, u + 50, v + 105, 15, "SZKLARNIE", 0x547748);
         break;
       }
-      case "factory": {
-        const [x, y] = project(u + 64, v + 87, 38);
-        cog(p, x, y, 18, 0xf4cc79);
-        p.box(u - 15, v + 92, 135, 18, 10, 0x778a77, 0x61735f, 0x465e50);
-        for (let i = 0; i < 5; i++)
-          p.box(u + i * 23, v + 95, 13, 11, 13, 0xe5ba75, 0xc08c4d, 0x9c7040, 10);
-        sign(parent, u + 60, v + 86, 78, "FABRYKA BIAŁEK", 0x795b42);
-        break;
-      }
-      case "network": {
-        for (let i = 0; i < 3; i++) {
-          const [x, y] = project(u + 32 + i * 35, v + 45, 46);
-          p.g
-            .moveTo(x, y + 20)
-            .lineTo(x, y - 9)
-            .quadraticCurveTo(x + 8, y - 20, x + 19, y - 8)
-            .lineTo(x + 19, y + 18)
-            .stroke({ color: 0xd0a463, width: 7 });
-          p.g.circle(x + 2, y - 4, 3).fill(0xfce3a2);
-        }
-        sign(parent, u + 69, v + 100, 39, "TRANSPORT", 0x587760);
-        break;
-      }
       case "gate": {
         for (const du of [-30, 80]) flag(p, u + du, v + 20, 110, 0x83ab59);
         for (let i = 0; i < 5; i++)
@@ -269,36 +297,6 @@ export const drawDistinctLandmark = (
         sign(parent, u + 66, v + 102, 20, "ELEKTROWNIA", 0x26445d, 0x99f8df);
         break;
       }
-      case "factory": {
-        pad(140, 90);
-        p.box(u, v, 135, 80, 48, 0x749bb4, 0x496e8c, 0x29485f);
-        p.box(u + 10, v + 10, 115, 60, 7, 0xaff7ed, 0x4aa9b6, 0x378a9b, 48);
-        p.box(u - 13, v + 87, 155, 22, 12, 0x8fabc0, 0x4b6a82, 0x304e65);
-        for (let i = 0; i < 6; i++) {
-          p.box(
-            u - 6 + i * 26,
-            v + 90,
-            15,
-            15,
-            11,
-            [0xe1a2b8, 0xa5e0d5, 0xefce93][i % 3],
-            0x9b83a3,
-            0x687d99,
-            12,
-          );
-          const [x, y] = project(u + 12 + i * 22, v + 70, 65);
-          p.g
-            .moveTo(x, y + 30)
-            .lineTo(x - 10, y - 2)
-            .lineTo(x + 12, y - 17)
-            .lineTo(x + 17, y - 5)
-            .stroke({ color: 0xe9a599, width: 5, join: "round" });
-        }
-        const [x, y] = project(u + 67, v + 82, 40);
-        cog(p, x, y, 13, 0x84e9e0);
-        sign(parent, u + 67, v + 15, 73, "BIOFABRYKA", 0x2c4664, 0xb8f8ef);
-        break;
-      }
       case "store": {
         pad(130, 90);
         for (const [du, dv, h] of [
@@ -316,24 +314,6 @@ export const drawDistinctLandmark = (
             .stroke({ color: 0x75e6d5, width: 5 });
         }
         sign(parent, u + 65, v + 102, 12, "MAŁE MAGAZYNY", 0x294860, 0xc6e7ff);
-        break;
-      }
-      case "network": {
-        pad(140, 100);
-        for (const [du, dv, h] of [
-          [0, 0, 75],
-          [90, 0, 60],
-          [0, 70, 42],
-          [90, 70, 70],
-        ]) {
-          p.box(u + du, v + dv, 40, 34, h, 0x96bbd2, 0x456e8d, 0x2c4f6c);
-          for (let r = 10; r < h; r += 16)
-            p.box(u + du + 4, v + dv + 35, 32, 1, 3, 0x6de6dc, 0x6de6dc, 0x6de6dc, r);
-        }
-        p.box(u + 40, v + 12, 50, 15, 12, 0xd3a2bf, 0x967695, 0x775a7e, 45);
-        p.box(u + 12, v + 34, 15, 39, 12, 0xa3dce7, 0x70aabc, 0x4d849b, 30);
-        p.box(u + 102, v + 34, 15, 39, 12, 0xa3dce7, 0x70aabc, 0x4d849b, 40);
-        sign(parent, u + 70, v + 108, 14, "SIEĆ TRANSPORTOWA", 0x28465e, 0xb6e9ed);
         break;
       }
       case "gate": {
@@ -419,24 +399,6 @@ export const drawDistinctLandmark = (
         p.g.circle(sx, sy, 5).fill(0x3c8b81);
       }
       sign(parent, u + 62, v + 88, 69, "BIBLIOTEKA DNA", 0x6b7b61);
-      break;
-    }
-    case "factory": {
-      p.box(u, v, 135, 90, 45, 0xf1ce91, 0xd29760, 0xab7248);
-      for (const du of [30, 95]) {
-        p.cylinder(u + du, v + 35, 29, 17, 0xb88657, 45);
-        const [x, y] = project(u + du, v + 35, 64);
-        p.g.ellipse(x, y - 9, 29, 20).fill(0x41968c);
-        p.g.ellipse(x - 6, y - 15, 13, 8).fill(0x6fbaaa);
-      }
-      p.box(u + 120, v + 15, 18, 20, 112, 0xe9bb82, 0xbd8050, 0x955d37);
-      for (let i = 0; i < 5; i++)
-        p.box(u + 118, v + 13, 22, 24, 5, 0x448b7b, 0x448b7b, 0x2b675f, 45 + i * 13);
-      const [x, y] = project(u + 61, v + 92, 34);
-      cog(p, x, y, 19, 0xf4cf7c);
-      p.box(u - 15, v + 96, 145, 15, 9, 0x55877b, 0x38665e, 0x254d48);
-      for (let i = 0; i < 6; i++) p.cylinder(u + i * 22, v + 103, 7, 10, 0xb8764e, 9);
-      sign(parent, u + 60, v + 90, 62, "FABRYKA BIAŁEK", 0x8c5e38);
       break;
     }
     case "wall": {
